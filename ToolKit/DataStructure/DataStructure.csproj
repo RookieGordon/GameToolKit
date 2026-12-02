@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Reference Include="Unity.Mathematics">
+        <HintPath>$(UnityReferencePath)\Unity.Mathematics.dll</HintPath>
+      </Reference>
+      <Reference Include="UnityEngine.MathematicsModule">
+        <HintPath>$(UnityReferencePath)\UnityEngine.MathematicsModule.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Common\Common.csproj" />
+      <ProjectReference Include="..\Tools\Tools.csproj" />
+    </ItemGroup>
+    
+    <!-- 链接DataStructure文件下的所有.cs文件，同时保持文件结构不变 -->
+    <ItemGroup>
+        <Compile Include="..\..\Unity\Assets\ToolKit\DataStructure\**\*.cs">
+            <Link>%(RecursiveDir)%(FileName)%(Extension)</Link>
+        </Compile>
+    </ItemGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+{
+    "name": "ManualModeTests",
+    "rootNamespace": "Tests",
+    "references": [
+        "GUID:d8b63aba1907145bea998dd612889d6b",
+        "GUID:66c30e1618b3e304c947405f48609d6e",
+        "GUID:d37602171e27e0540a2c60d6fbf6966a",
+        "GUID:e15874036c83d60489d9fb79d67e8f53",
+        "GUID:77c43bf134f4c524b869fbfb6757ff7d",
+        "GUID:15e6414c3e4cbc84a8b0c7f7e9ac9b8c",
+        "GUID:8453e711170a19a4488860e1563be927"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

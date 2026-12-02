@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Common\Common.csproj" />
+    </ItemGroup>
+    
+    <ItemGroup>
+        <Compile Include="..\..\Unity\Assets\ToolKit\Tools\**\*.cs">
+            <Link>%(RecursiveDir)%(FileName)%(Extension)</Link>
+        </Compile>
+    </ItemGroup>
+    
+    <ItemGroup>
+      <Folder Include="..\..\Unity\Assets\ToolKit\Tools\Common\AsyncLockSystem\">
+        <Link>Common\AsyncLockSystem</Link>
+      </Folder>
+    </ItemGroup>
+
+</Project>
